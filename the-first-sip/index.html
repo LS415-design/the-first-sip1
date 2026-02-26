@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The First Sip | Indian Cafe</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f1ea;
+            color: #333;
+        }
+
+        /* ================= HEADER ================= */
+
+        header {
+            background: #2c1b18;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* LOGO AREA */
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        /* ====== LOGO IMAGE SPACE ====== */
+        .logo img {
+            height: 80px;
+            px;
+            /* Logo size */
+            width: auto;
+            margin-right: 40px;
+            /* Gap between logo and name */
+        }
+
+        /* ================= NAVIGATION ================= */
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffb74d;
+        }
+
+        /* ================= HERO SECTION ================= */
+
+        .hero {
+    height: 90vh;
+    background: url("back.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+        .hero h1 {
+            font-size: 55px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #ff9800;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #e68900;
+        }
+
+        /* ================= SECTION ================= */
+
+        section {
+            padding: 80px 60px;
+            text-align: center;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 260px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px 0 5px;
+        }
+
+        .card p {
+            padding: 0 15px 10px;
+            font-size: 14px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #ff9800;
+            margin-bottom: 15px;
+        }
+
+        /* ABOUT */
+        .about {
+            background: #ede0d4;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #2c1b18;
+            color: white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1a0f0d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media(max-width:768px) {
+            nav {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <!-- ================= LOGO SPACE START ================= -->
+        <div class="logo">
+
+            <!-- 🔥 INSERT YOUR LOGO IMAGE FILE NAME BELOW -->
+            <!-- Example: <img src="logo.png" alt="The First Sip Logo"> -->
+
+            <img src="logo.png" alt="The First Sip Logo">
+
+            THE FIRST SIP
+
+        </div>
+        <!-- ================= LOGO SPACE END ================= -->
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Coffee</a>
+            <a href="#shakes">Shakes</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <div class="hero" id="home">
+        <div>
+            <h1>India’s Favourite Coffee Spot ☕</h1>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </div>
+
+    <!-- COFFEE SECTION -->
+    <section id="menu">
+        <h2>☕ Coffee & Tea Specials</h2>
+
+        <div class="menu-container">
+
+            <div class="card">
+                <img src="back.jpg">
+                <h3>Masala Chai</h3>
+                <p>Traditional Indian spiced tea.</p>
+                <div class="price">₹40</div>
+            </div>
+
+            <div class="card">
+                <img src="expr.jpg">
+                <h3>Espresso</h3>
+                <p>Strong & bold Italian coffee.</p>
+                <div class="price">₹90</div>
+            </div>
+
+            <div class="card">
+                <img src="cap.jpg">
+                <h3>Cappuccino</h3>
+                <p>Rich coffee with creamy foam.</p>
+                <div class="price">₹120</div>
+            </div>
+
+            <div class="card">
+                <img src="Chocolate Shake.jpg">
+                <h3>Cold Coffee</h3>
+                <p>Chilled refreshing delight.</p>
+                <div class="price">₹110</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SHAKES SECTION -->
+    <section id="shakes">
+        <h2>🥤 Premium Milkshakes</h2>
+
+        <div class="menu-container">
+
+            <div class="card">
+                <img src="Chocolate Shake.jpg">
+                <h3>cholate shake</h3>
+                <p>Rich chocolate creamy shake.</p>
+                <div class="price">₹150</div>
+            </div>
+
+            <div class="card">
+                <img src="Chocolate Shake.jpg">
+                <h3>Oreo Shake</h3>
+                <p>Crunchy Oreo blended shake.</p>
+                <div class="price">₹160</div>
+            </div>
+
+            <div class="card">
+                <img src="mango.jpg">
+                <h3>Mango Shake</h3>
+                <p>Fresh Alphonso mango delight.</p>
+                <div class="price">₹140</div>
+            </div>
+
+
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>About The First Sip</h2>
+        <p style="margin-top:20px; max-width:700px; margin:auto;">
+            At The First Sip, we blend Indian tradition with modern taste.
+            From Masala Chai to premium milkshakes, we serve happiness in every sip.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Visit Us</h2>
+        <p style="margin-top:20px;">📍 KALLAPATTI MAIN ROAD,SHARP NAGAR,COIMBATORE 641048</p>
+        <p>📞 +91 6380627730</p>
+        <p>✉ thefirstsip@email.com</p>
+    </section>
+
+    <footer>
+        © 2026 The First Sip | Made with ❤️ in India
+    </footer>
+
+</body>
+
+</html>
